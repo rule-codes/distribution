@@ -1,0 +1,9 @@
+description: "A layout vocabulary for describing space distribution strategy along an axis, decoupled from any rendering engine, in Swift."
+topics:
+  - molecules
+  - layout
+  - distribution
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
