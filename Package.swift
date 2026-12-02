@@ -12,10 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Distribution", targets: ["Distribution"]),
-
-        .library(name: "Distribution Foundation Integration", targets: ["Distribution Foundation Integration"]),
-        .library(name: "Distribution Test Support", targets: ["Distribution Test Support"]),
+        .library(name: "Distribution", targets: ["Distribution"])
     ],
     dependencies: [],
     targets: [
@@ -25,25 +22,10 @@ let package = Package(
             path: "Sources/Distribution"
         ),
 
-        .target(
-            name: "Distribution Foundation Integration",
-            dependencies: [
-                .target(name: "Distribution")
-            ],
-            path: "Sources/Distribution Foundation Integration"
-        ),
-        .target(
-            name: "Distribution Test Support",
-            dependencies: [
-                .target(name: "Distribution")
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Distribution Tests",
             dependencies: [
-                .target(name: "Distribution"),
-                .target(name: "Distribution Test Support"),
+                .target(name: "Distribution")
             ],
             path: "Tests/Distribution Tests"
         ),
