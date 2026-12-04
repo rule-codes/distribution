@@ -13,9 +13,9 @@ extension `Distribution Policy Tests` {
 
         static let fixtures: [Fixture] = [
             Fixture(value: .fill, json: #"{"fill":{}}"#),
-            Fixture(value: .spaceBetween, json: #"{"space":{"_0":{"between":{}}}}"#),
-            Fixture(value: .spaceAround, json: #"{"space":{"_0":{"around":{}}}}"#),
-            Fixture(value: .spaceEvenly, json: #"{"space":{"_0":{"evenly":{}}}}"#),
+            Fixture(value: .space(.between), json: #"{"space":{"_0":{"between":{}}}}"#),
+            Fixture(value: .space(.around), json: #"{"space":{"_0":{"around":{}}}}"#),
+            Fixture(value: .space(.evenly), json: #"{"space":{"_0":{"evenly":{}}}}"#),
         ]
 
         @Test(arguments: fixtures)
